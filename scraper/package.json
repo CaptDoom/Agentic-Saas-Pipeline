@@ -1,0 +1,24 @@
+{
+  "name": "fitness-sales-scraper",
+  "version": "1.0.0",
+  "description": "Scraping layer for FitnessSalesAgent",
+  "main": "dist/index.js",
+  "scripts": {
+    "build": "tsc",
+    "start": "node dist/index.js",
+    "test": "vitest run"
+  },
+  "dependencies": {
+    "crawlee": "^3.9.0",
+    "playwright": "^1.42.0",
+    "kafkajs": "^2.2.4",
+    "fingerprint-generator": "^2.1.0",
+    "fingerprint-injector": "^2.1.0",
+    "dotenv": "^16.4.5"
+  },
+  "devDependencies": {
+    "@types/node": "^20.12.7",
+    "typescript": "^5.4.5",
+    "vitest": "^1.5.0"
+  }
+}

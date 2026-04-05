@@ -1,0 +1,27 @@
+[project]
+name = "fitness_sales_agent_backend"
+version = "0.1.0"
+description = "Backend event pipeline and agents for FitnessSalesAgent"
+authors = [{ name = "AE", email = "ae@example.com" }]
+requires-python = ">=3.11"
+dependencies = [
+    "fastapi>=0.111.0",
+    "uvicorn>=0.30.0",
+    "celery>=5.4.0",
+    "redis>=5.0.4",
+    "kombu>=5.3.7",
+    "confluent-kafka>=2.4.0",
+    "langgraph>=0.1.0",
+    "openai>=1.30.0",
+    "psycopg2-binary>=2.9.9",
+    "sqlalchemy>=2.0.30",
+    "pinecone-client>=4.1.0",
+    "langsmith>=0.1.60",
+    "python-dotenv>=1.0.1",
+    "slack-bolt>=1.20.0",
+    "playwright>=1.43.0"
+]
+
+[build-system]
+requires = ["setuptools>=42", "wheel"]
+build-backend = "setuptools.build_meta"
